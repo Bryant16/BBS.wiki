@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/Bryant16/B.B.Scouting/main/bbs_schema.png)
