@@ -10,11 +10,10 @@
 * create and track evaluations of a player through a form specific to the type of player(pitcher or nonpitcher)
 * record notes on the given player, such as physical description, abilities, and summary
 
-## 4. Search for players that have been created
-* search page that displays all players being tracked by the given user
-* sort the players by different criteria such as position, righty vs lefty, etc
-* search bar to easily access a player in the database
-
-## 5. Player Profile page to upload videos and images of the player  
+## 4. Player Profile page to upload videos and images of the player  
 * Each player profile will allow for a cover photo upload
 * stretch goal to be able to upload videos of the player 
+
+## 5. Create and delete notes on a player
+* Create new notes under given categories for a player
+* delete notes for a player 
