@@ -1,1 +1,1 @@
-![title](Images/bbs_schema.png)
+![](https://raw.githubusercontent.com/Bryant16/BBS/main/Images/bbs_schema.png)
