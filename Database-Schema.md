@@ -1,1 +1,1 @@
-![title](Images/bbs_schema.png)   
+![title](Images/bbs_schema.png)
